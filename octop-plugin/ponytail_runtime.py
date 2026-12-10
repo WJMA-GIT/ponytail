@@ -35,7 +35,7 @@ PLUGIN_DIR = Path(__file__).resolve().parent
 #: Written by ``octop/tools/sync_upstream.py`` from upstream's own ``plugin.yaml``.
 UPSTREAM_VERSION = "5.3.3"
 #: Upstream sync point (tip of upstream/main when the fork last merged).
-PINNED_COMMIT = "ebd8654"
+PINNED_COMMIT = "7820327"
 #: Newest upstream commit that touched the vendored files (provenance of the bytes).
 CONTENT_COMMIT = "ca88b4f377fd94f780ac9035808dc4dc54e7a9cf"
 
